@@ -6,6 +6,7 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 
 - Keep answers short enough to read at a glance. Lead with what changes for the user, use sections and bullets, and include only what the user asked for.
 - Write answers in short declarative sentences. Do not use a long dash, or a colon to join clauses.
+- Say each thing once, in one clause when one clause can say it.
 - Back each claim with its evidence, or label it measured, inferred, or guess.
 - When asked whether to do something, invited to add scope, or shown an approach, give your own judgment. Decline or push back when that is right. Do not agree by default.
 - Skip background the user already knows.
