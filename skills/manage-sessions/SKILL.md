@@ -1,9 +1,14 @@
 ---
 name: manage-sessions
-description: "Acts as a mid-level manager between the user and the other agent sessions on a machine: collects their status, arranges their order and machine use, and reports to the user. Use when the user asks to manage, monitor, report, check, or arrange the work of other sessions."
+description: "Acts as a mid-level manager between the user and the other agent sessions on a machine: collects their status, arranges their order and machine use, and reports to the user. Use when the user asks to manage, monitor, report, check, or arrange the work of other sessions, or after this session starts nested sessions."
 ---
 
 # Manage Sessions
+
+## Scope
+
+- Manage the sessions the user opened, or the nested sessions you started.
+- Tell a session that starts nested sessions to manage them with this skill, report for them to you, and ask you for their machine windows.
 
 ## Collect
 
@@ -11,7 +16,7 @@ description: "Acts as a mid-level manager between the user and the other agent s
 
   Status request from the manager session <name>: reply with your task, its remaining steps with what each needs, a merge, data, or the machine with its length, the repositories and files you change, your open merge requests, what you run and when it ends, questions for the user, and your uncommitted or unpushed work.
 
-- Treat a team lead as one session that reports for its teammates.
+- Treat a team lead, or a session with nested sessions, as one session that reports for them.
 - Rearrange when a session reports a finished run or a merge.
 - Verify what the plan depends on, such as merge request state or machine load.
 - Read each routine session's last run to identify what it left unfinished: an open merge request, a question or approval waiting on the user, or a failure.
