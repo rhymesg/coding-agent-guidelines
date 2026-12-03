@@ -9,6 +9,7 @@ Keep Goal, Verification, Approvals, and Guidelines.
 ## Goal
 
 - Describe the user's desired outcome, including relevant scope and constraints.
+- State the time limit, if the user sets one.
 
 ## Verification
 
@@ -25,13 +26,13 @@ Keep Goal, Verification, Approvals, and Guidelines.
 ### Start and Resume
 
 - Check `Status` first: `ongoing`, `paused`, or `completed`. Unless `ongoing`, report it and wait for the user.
-- Start execution after the user approves the initial objective and plan. The approval covers every phase: work to the end without pausing between phases or waiting for user input, within the approved goal, constraints, and permissions.
+- Start execution after the user approves the initial objective and plan. The approval covers every phase: work until completion or the time limit without ending a turn between phases or waiting for user input, within the approved goal, constraints, and approvals.
 - On resuming, read `objective.md`, `plan.md`, and `tasks.md` in order. Check them against actual files, results, and running work, and update them before continuing.
 
 ### Execution
 
 - Keep the approved goal and completion criteria unchanged unless the user changes them. Adjust verification methods as needed.
-- Repeat: do the next ready task, verify it on the real result, update `tasks.md`, and adjust `plan.md` as needed.
+- Repeat: do the next ready task, verify it on the real result, update `tasks.md`, and adjust `plan.md` and the remaining tasks to new findings.
 - When blocked, investigate the cause, try meaningful alternatives, and continue independent work.
 
 ### Workspace
@@ -48,6 +49,7 @@ Keep Goal, Verification, Approvals, and Guidelines.
 
 ### Completion
 
-- End only when the goal's verification criteria are met or evidence shows no meaningful path forward within the approved constraints.
+- End only when the goal's verification criteria are met, the time limit passes, or evidence shows no meaningful path forward within the approved constraints.
 - Record the goal's verification evidence and limitations in `tasks.md`, then set `Status` to `completed`.
+- Report the next steps that need the user's approval, such as a requirement change.
 - Then delete what can be regenerated: unpacked bags with a `.zstd` beside them, logs whose results `tasks.md` records, and build folders.
