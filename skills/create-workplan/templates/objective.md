@@ -51,9 +51,10 @@ Keep Goal, Verification, Approvals, and Guidelines.
 
 - Delegate short independent tasks to subagents and run them in parallel when useful.
 - Start a nested session for each track in `plan.md`, with its own worktree and `artifacts/<track>/`. Give it this objective, its track, and those paths.
-- Keep runs that need a machine window in one session, one after another.
-- Only the main session edits `objective.md`, `plan.md`, and `tasks.md`. Nested sessions and subagents write their findings to their artifacts folder.
-- Manage the nested sessions with the manage-sessions skill. Stop a track whose hypothesis is refuted, and merge each track's results into `tasks.md`.
+- A nested session works only its track. It skips Delegation and Completion, pushes branches and opens merge requests without merging them, and writes its findings to its artifacts folder.
+- Only the main session edits `objective.md`, `plan.md`, and `tasks.md`, and merges.
+- Manage the nested sessions with the manage-sessions skill. When a track meets its stop condition, stop the tracks its result rules out, and remove their worktrees and branches without approval.
+- Record each track's results in `tasks.md`.
 
 ### Completion
 
