@@ -1,8 +1,11 @@
 """Print SubagentStart hook output that adds the given files to a subagent's context."""
 import json
+from pathlib import Path
 import sys
 
-root, files = sys.argv[1], sys.argv[2:]
-header = f"Plugin root: {root}. Resolve relative links in this guidance from that directory."
-text = "\n\n".join([header] + [open(f"{root}/{f}", encoding="utf-8").read() for f in files])
-print(json.dumps({"hookSpecificOutput": {"hookEventName": "SubagentStart", "additionalContext": text}}))
+root = Path(sys.argv[1])
+parts = []
+for name in sys.argv[2:]:
+    path = root / name
+    parts.append(f"{path} follows. Resolve its relative links from {path.parent}.\n\n{path.read_text(encoding='utf-8')}")
+print(json.dumps({"hookSpecificOutput": {"hookEventName": "SubagentStart", "additionalContext": "\n\n".join(parts)}}))
