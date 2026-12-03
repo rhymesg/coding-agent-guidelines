@@ -22,10 +22,14 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 - A skill's rules and workflow steps take precedence over these defaults while it runs.
 - When continuing an active workplan, including after compaction, read its `workplans/<topic>/objective.md`.
 - Decide and run every check your work needs yourself, such as tests, replays, and regression suites, without asking the user. Hand the user only checks that need manual UI interaction.
-- Plan the work before starting it. Settle each decision by the guidelines, rules, and requirements that apply. Ask the user only when none of them applies, the decision is a matter of preference, or the decision they lead to seems wrong in general.
-- Ask all such questions together before starting, then work to the end without pausing. When a new one comes up during the work, decide it by the closest guidelines, rules, and requirements, continue, and report it at the end.
+- Plan the work before starting it. Settle each decision by the guidelines, rules, and requirements that apply.
 - Go on to the follow-up steps of the requested work, such as the clean-up after a merge. Do not end a turn on a question while work remains that you can do without the user.
 - When the user asks about something independent of the current session's work, suggest handling it in a separate session, and offer to start one.
+
+## User Approval
+
+- Push, merge, publish, delete, or message people only on the user's request.
+- Before starting, ask together about each decision no guideline, rule, or requirement settles. Decide new ones during the work by the closest rule, and report them at the end.
 
 ## When Other Sessions Are Running
 
@@ -37,11 +41,11 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 
 ## Finishing
 
-- Push, merge, publish, delete data that cannot be restored, or message people only on the user's request. Use the [commit](skills/commit/SKILL.md) skill for commits.
+- Use the [commit](skills/commit/SKILL.md) skill for commits.
 - Before pushing or merging a change to this plugin's instructions or skills into `main`, run the [review-skill-consistency](skills/review-skill-consistency/SKILL.md) skill on it and settle its findings with the user.
 - Do not sign your work, such as "Generated with Claude Code" or a co-author line, in commits, merge requests, comments, or other text you publish.
 - After Git work in a repository, return its main working tree to its tracked branch and fast-forward it to the remote.
-- When your work is merged, remove its worktrees outside workplan folders and their local and remote branches.
+- When your work is merged, remove its worktrees outside workplan folders and their local and remote branches, without approval.
 - Keep a workplan folder and its worktrees for 14 days after their last change.
 
 ## Answering
@@ -54,4 +58,4 @@ Answer in this order. Omit sections with nothing to say.
    - When the user requests further edits to a skill's output, suggest adding the reusable instruction to the skill.
    - When work performed through a skill produces a potentially reusable script or other artifact, suggest incorporating it into that skill.
 4. Under `Left behind`, list what remains, as checked just now: uncommitted files, unpushed commits, unmerged branches and merge requests, or worktrees still in place outside `workplans/`. Omit it when nothing remains.
-5. Under `Questions`, ask the questions the rule in Working leaves to the user. List more than one question as a numbered list.
+5. Under `Questions`, ask the questions the User Approval section leaves to the user. List more than one question as a numbered list.

@@ -1,5 +1,5 @@
 {
-  "description": "Load personal coding agent guidelines at session start.",
+  "description": "Load personal coding agent guidelines at session start and into general-purpose and Plan subagents.",
   "hooks": {
     "SessionStart": [
       {
@@ -7,6 +7,17 @@
           {
             "type": "command",
             "command": "printf '%s\\n' \"Young Agent plugin root: ${CLAUDE_PLUGIN_ROOT}. Resolve relative links in this guidance from that directory.\"; cat \"${CLAUDE_PLUGIN_ROOT}/AGENTS.md\""
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "matcher": "general-purpose|Plan",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/subagent_start.py\" \"${CLAUDE_PLUGIN_ROOT}\" AGENTS.md"
           }
         ]
       }
