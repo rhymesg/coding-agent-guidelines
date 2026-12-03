@@ -21,6 +21,10 @@ Once the intent is clear, reply with one proposal each turn, up to about 300 wor
 
 - `Intent`: what you understand the user wants: goal, scope, constraints, and success criteria, as applicable.
 - Following sections as appropriate, such as approach and open decisions. State each choice the guidelines, rules, or requirements settle in the approach, with the rule named.
+- `Tracks`, when the work splits into parallel nested sessions:
+  - one track per hypothesis, with the test that tells the hypotheses apart and a stop condition;
+  - or one track per independent part or problem, with its own verification.
+  - Keep runs that need a machine window in one track, one after another.
 - `Suggestions`, until the user picks an option or persuades you, and again when the intent changes:
   - Viable alternatives for each choice the guidelines, rules, and requirements leave open, such as architecture or method, weighed on simplicity, maintainability, readability, expandability, and best practice. Present them as a table, labelling each option `(recommended)`, `(yours)`, or `(existing)` where applicable:
 
