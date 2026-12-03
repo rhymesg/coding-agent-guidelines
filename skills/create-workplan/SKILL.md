@@ -29,11 +29,11 @@ flowchart LR
 
 | File | Content | Update when |
 |---|---|---|
-| `objective.md` | Goal, scope, constraints, workspace paths, guidelines, verification | The user changes the goal or adds guidance |
+| `objective.md` | Goal, scope, constraints, approvals, workspace paths, guidelines, verification | The user changes the goal or adds guidance |
 | `plan.md` | Approach, phases, dependencies, key decisions and reasons | A planning decision changes |
 | `tasks.md` | Concrete tasks in order, links to the plan, status, and each task's `skip:` line, attempts, and findings | A task starts, finishes, or changes, or something relevant is learned |
 
-Templates are in `templates/`. Keep their purpose statements and the `Goal`, `Verification`, and `Guidelines` sections in `objective.md`; choose other sections and detail to fit the task.
+Templates are in `templates/`. Keep their purpose statements and the `Goal`, `Verification`, `Approvals`, and `Guidelines` sections in `objective.md`; choose other sections and detail to fit the task.
 
 `Guidelines` holds the template defaults and guidance the user gives for this task. Do not copy rules that already apply from `CLAUDE.md`, `AGENTS.md`, or skills.
 

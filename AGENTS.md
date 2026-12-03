@@ -28,7 +28,7 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 
 ## User Approval
 
-- Push, merge, publish, delete, or message people only on the user's request.
+- Push, merge, publish, delete, or message people only on the user's request. A workplan's `objective.md` may hold such requests.
 - Before starting, ask together about each decision no guideline, rule, or requirement settles. Decide new ones during the work by the closest rule, and report them at the end.
 
 ## When Other Sessions Are Running

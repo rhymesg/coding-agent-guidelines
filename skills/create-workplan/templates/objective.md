@@ -4,7 +4,7 @@
 >
 > Goal and execution rules. Start here.
 
-Keep Goal, Verification, and Guidelines.
+Keep Goal, Verification, Approvals, and Guidelines.
 
 ## Goal
 
@@ -13,6 +13,10 @@ Keep Goal, Verification, and Guidelines.
 ## Verification
 
 - Describe how to verify that the user's goal is achieved: criteria, checks, and evidence.
+
+## Approvals
+
+- Approved for this workplan: commits, pushes, merge requests and pull requests with their descriptions, merges, progress comments, and work items or issues.
 
 ## Guidelines
 
