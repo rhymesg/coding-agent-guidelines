@@ -51,5 +51,4 @@ Keep Goal, Verification, Approvals, and Guidelines.
 
 - End only when the goal's verification criteria are met, the time limit passes, or evidence shows no meaningful path forward within the approved constraints.
 - Record the goal's verification evidence and limitations in `tasks.md`, then set `Status` to `completed`.
-- Report the next steps that need the user's approval, such as a requirement change, each with what was prepared for it.
 - Then delete what can be regenerated: unpacked bags with a `.zstd` beside them, logs whose results `tasks.md` records, and build folders.
