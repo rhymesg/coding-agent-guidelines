@@ -43,6 +43,6 @@ Use the [brainstorm](../brainstorm/SKILL.md) skill's results from the current co
 
 1. Create the workplan from the templates using the structure above, and draft `objective.md`.
 2. Record agreed verification in `objective.md` and the approach, alternatives, and decision reasons in `plan.md`, checked as the brainstorm skill's workflow requires; revise until the user approves both.
-   - Plan only work the Approvals section covers. List steps that need other approval as next steps after completion.
+   - Plan only work the Approvals section covers, aimed at preparing the steps that need other approval, such as a drafted change and its evidence. List those steps as next steps after completion.
 3. Break the approved plan into `tasks.md`, linking plan sections and recording dependencies and status.
 4. Start execution following `objective.md`.
