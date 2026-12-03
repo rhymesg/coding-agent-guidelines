@@ -29,7 +29,6 @@ description: "Acts as a mid-level manager between the user and the other agent s
 - Order steps, not sessions: a step needs a merge, data, or the machine, and a session's independent steps run early.
 - Start with the step that unblocks the most others.
 - In reports and merge orders, treat one task's merge requests across repositories as one step; they merge as one group, as in the [make-mr-and-merge](../make-mr-and-merge/SKILL.md) skill. Other work keeps merging into the pinned repositories while a version-pin MR waits for its checks.
-- After a merge, have each session whose work depends on it rebase before its load-sensitive run.
 
 ### Machine
 
@@ -40,6 +39,7 @@ description: "Acts as a mid-level manager between the user and the other agent s
 ### Messages
 
 - Tell each session only what concerns it.
+- Tell a session what changed, such as a merge or a free window; the session decides what to run.
 - Send each hand-over to the waiting session as a message.
 - Hand a finding, such as a bug or an unowned merge request, to the session working on its area.
 - Keep messages short: a dependency, a result, a question, or a user request, marked as coming from the user.
