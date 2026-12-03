@@ -9,7 +9,7 @@ Keep Goal, Verification, Approvals, and Guidelines.
 ## Goal
 
 - Describe the user's desired outcome, including relevant scope and constraints.
-- State the time limit, if the user sets one.
+- State the time limit as a date and clock time, if the user sets one.
 
 ## Verification
 
@@ -32,7 +32,7 @@ Keep Goal, Verification, Approvals, and Guidelines.
 ### Execution
 
 - Keep the approved goal and completion criteria unchanged unless the user changes them. Adjust verification methods as needed.
-- Repeat: do the next ready task, verify it on the real result, update `tasks.md`, and adjust `plan.md` and the remaining tasks to new findings.
+- Repeat: check the clock against the time limit, do the next ready task, verify it on the real result, update `tasks.md`, and adjust `plan.md` and the remaining tasks to new findings.
 - When blocked, investigate the cause, try meaningful alternatives, and continue independent work.
 
 ### Workspace
@@ -51,4 +51,4 @@ Keep Goal, Verification, Approvals, and Guidelines.
 
 - End only when the goal's verification criteria are met, the time limit passes, or evidence shows no meaningful path forward within the approved constraints.
 - Record the goal's verification evidence and limitations in `tasks.md`, then set `Status` to `completed`.
-- Then delete what can be regenerated: unpacked bags with a `.zstd` beside them, logs whose results `tasks.md` records, and build folders.
+- Then delete, without approval, what can be regenerated: unpacked bags with a `.zstd` beside them, logs whose results `tasks.md` records, and build folders.
