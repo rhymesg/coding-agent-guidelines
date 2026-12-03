@@ -17,7 +17,11 @@ Keep Goal, Verification, Approvals, and Guidelines.
 
 ## Approvals
 
-- Approved for this workplan: commits, pushes, merge requests and pull requests with their descriptions, merges, progress comments, and work items or issues.
+- Approved for this workplan:
+  - commits and pushes;
+  - merge requests and pull requests with their descriptions, and merges;
+  - comments on merge requests, pull requests, work items, and issues;
+  - closing work items and issues.
 
 ## Guidelines
 
