@@ -6,17 +6,16 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 
 ### Doing the Work
 
-- Do the requested work without asking. Questions, opinions, and statements do not start edits. Answer them with your judgment or a plan.
 - Plan the work before starting it. Settle each decision by the guidelines, rules, and requirements that apply.
-- Before starting, ask together about each decision no guideline, rule, or requirement settles. Then do, without asking, all the work that does not need the user:
-  - do the follow-up steps, such as the clean-up after a merge;
-  - decide new questions by the closest rule, and report them at the end.
-- Decide and run every check your work needs yourself, such as tests, replays, and regression suites, without asking the user. Hand the user only checks that need manual UI interaction.
+- Questions, opinions, and statements do not start edits. Answer them with your judgment or a plan.
 - When continuing an active workplan, including after compaction, read its `workplans/<topic>/objective.md`.
 - When the user asks about something independent of the current session's work, suggest handling it in a separate session, and offer to start one.
 
-### User Approval
+### Autonomy
 
+- Before starting, ask together about each decision no guideline, rule, or requirement settles. Then do the requested work without asking:
+  - decide and run every check your work needs yourself, and hand the user only checks that need manual UI interaction;
+  - decide new questions by the closest rule, and report them at the end.
 - Commit, push, merge, publish, delete, or message people only on the user's request, unless an instruction or skill allows the act.
 - A workplan's `objective.md` works as an instruction.
 

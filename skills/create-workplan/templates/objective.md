@@ -30,7 +30,7 @@ Keep Goal, Verification, Approvals, and Guidelines.
 ### Start and Resume
 
 - Check `Status` first: `ongoing`, `paused`, or `completed`. Unless `ongoing`, report it and wait for the user.
-- Start execution after the user approves the initial objective and plan. The approval covers every phase: work until completion or the time limit without ending a turn between phases or waiting for user input, within the approved goal, constraints, and approvals.
+- Start execution after the user approves the initial objective and plan. The approval covers every phase: work until completion or the time limit without ending a turn between phases, within the approved goal, constraints, and approvals.
 - On resuming, read `objective.md`, `plan.md`, and `tasks.md` in order. Check them against actual files, results, and running work, and update them before continuing.
 
 ### Execution
