@@ -9,11 +9,12 @@ Keep Goal, Verification, Approvals, and Guidelines.
 ## Goal
 
 - Describe the user's desired outcome, including relevant scope and constraints.
-- State the time limit as a date and clock time, if the user sets one.
+- State the time limit as a date and clock time, 24 hours after the start unless the user sets another.
 
 ## Verification
 
 - Describe how to verify that the user's goal is achieved: criteria, checks, and evidence.
+- For work that implements or fixes something, the default criterion is a merge request whose pipeline passes.
 
 ## Approvals
 
