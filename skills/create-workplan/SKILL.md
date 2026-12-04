@@ -35,20 +35,18 @@ flowchart LR
 
 Templates are in `templates/`. Keep their purpose statements and the `Goal`, `Verification`, `Approvals`, and `Guidelines` sections in `objective.md`; choose other sections and detail to fit the task.
 
-`Guidelines` holds the template defaults and guidance the user gives for this task. Do not copy rules that already apply from `CLAUDE.md`, `AGENTS.md`, or skills.
-
 ## Objective
 
-- `Goal`: the user's desired outcome, with its scope and constraints. When the outcome is a changed repository, it is by default merge requests whose pipelines pass.
-- `Time limit`: a date and clock time, 24 hours after the user approves the objective and plan, unless the user sets another. Fill it in at approval.
+- `Goal`: the user's desired outcome, with its scope and constraints, and a time limit as a date and clock time. When the outcome is a changed repository, it is by default merge requests whose pipelines pass. The time limit is by default 24 hours after the user approves the objective and plan.
 - `Verification`: the criteria, checks, and evidence that show the goal is achieved.
+- `Guidelines`: the template defaults and guidance the user gives for this task. Do not copy rules that already apply from `CLAUDE.md`, `AGENTS.md`, or skills.
 
 ## Workflow
 
 Use the [brainstorm](../brainstorm/SKILL.md) skill's results from the current context. When there are none, use that skill first. For an existing workplan, start with `objective.md`.
 
 1. Create the workplan from the templates using the structure above, and draft `objective.md`.
-2. Record agreed verification in `objective.md` and the approach, alternatives, and decision reasons in `plan.md`, checked as the brainstorm skill's workflow requires; revise until the user approves both.
+2. Record agreed verification in `objective.md` and the approach, alternatives, and decision reasons in `plan.md`, checked as the brainstorm skill's workflow requires; revise until the user approves both. Then fill in the time limit.
    - Plan only work the Approvals section covers, as the template's Execution section describes.
 3. Break the approved plan into `tasks.md`, linking plan sections and recording dependencies and status.
 4. Start execution following `objective.md`.
