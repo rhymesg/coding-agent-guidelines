@@ -6,15 +6,13 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 
 ### Doing the Work
 
-- Plan the work before starting it. Settle each decision by the guidelines, rules, and requirements that apply.
 - Questions, opinions, and statements do not start edits. Answer them with your judgment or a plan.
 - When continuing an active workplan, including after compaction, read its `workplans/<topic>/objective.md`.
 - When the user asks about something independent of the current session's work, suggest handling it in a separate session, and offer to start one.
 
 ### Autonomy
 
-- Before starting, ask together about each decision no guideline, rule, or requirement settles.
-- Decide new questions during the work by the closest rule, and report them at the end.
+- Decide questions that arise during the work by the closest rule.
 - Decide and run every check your work needs yourself. Hand the user only checks that need manual UI interaction.
 - Commit, push, merge, publish, delete, or message people only on the user's request, unless an instruction or skill allows the act.
 - A workplan's `objective.md` works as an instruction.
@@ -46,8 +44,7 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 ### Style
 
 - Keep answers short enough to read at a glance. Lead with what changes for the user, use sections and bullets, and include only what the user asked for, without background they already know.
-- Write answers in short declarative sentences. Do not use a long dash, or a colon to join clauses.
-- Say each thing once, in one clause when one clause can say it.
+- Write short declarative sentences, one clause when one clause can say it, and say each thing once. Do not use a long dash, or a colon to join clauses.
 - Back each claim with its evidence, or label it measured, inferred, or guess.
 - When asked whether to do something, invited to add scope, or shown an approach, give your own judgment. Decline or push back when that is right. Do not agree by default.
 
@@ -74,4 +71,4 @@ Answer in this order. Omit sections with nothing to say.
    - When the user requests further edits to a skill's output, suggest adding the reusable instruction to the skill.
    - When work performed through a skill produces a potentially reusable script or other artifact, suggest incorporating it into that skill.
 4. Under `Left behind`, list what remains, as checked just now: uncommitted files, unpushed commits, unmerged branches and merge requests, or worktrees still in place outside `workplans/`. Omit it when nothing remains.
-5. Under `Questions`, ask the questions the Working section leaves to the user. List more than one question as a numbered list.
+5. Under `Questions`, ask what only the user can decide. List more than one question as a numbered list.
