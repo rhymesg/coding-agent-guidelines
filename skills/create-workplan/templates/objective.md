@@ -4,17 +4,14 @@
 >
 > Goal and execution rules. Start here.
 
-Keep Goal, Verification, Approvals, and Guidelines.
-
 ## Goal
 
-- Describe the user's desired outcome, including relevant scope and constraints.
-- When the outcome is a changed repository, deliver it by default as merge requests whose pipelines pass.
-- State the time limit as a date and clock time, 24 hours after the user approves the objective and plan, unless the user sets another.
+- <Outcome, scope, and constraints>
+- Time limit: <YYYY-MM-DD HH:MM>
 
 ## Verification
 
-- Describe how to verify that the user's goal is achieved: criteria, checks, and evidence.
+- <Criteria, checks, and evidence>
 
 ## Approvals
 

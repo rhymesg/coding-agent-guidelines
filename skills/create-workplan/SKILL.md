@@ -37,6 +37,12 @@ Templates are in `templates/`. Keep their purpose statements and the `Goal`, `Ve
 
 `Guidelines` holds the template defaults and guidance the user gives for this task. Do not copy rules that already apply from `CLAUDE.md`, `AGENTS.md`, or skills.
 
+## Objective
+
+- `Goal`: the user's desired outcome, with its scope and constraints. When the outcome is a changed repository, it is by default merge requests whose pipelines pass.
+- `Time limit`: a date and clock time, 24 hours after the user approves the objective and plan, unless the user sets another. Fill it in at approval.
+- `Verification`: the criteria, checks, and evidence that show the goal is achieved.
+
 ## Workflow
 
 Use the [brainstorm](../brainstorm/SKILL.md) skill's results from the current context. When there are none, use that skill first. For an existing workplan, start with `objective.md`.
