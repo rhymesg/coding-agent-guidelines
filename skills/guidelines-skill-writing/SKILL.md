@@ -9,5 +9,5 @@ description: "Keeps skills and agent instructions short and consistent. Use when
 - Start the description with a short sentence on what the skill helps achieve, then a sentence starting "Use when" that states the trigger.
 - Start the body directly with rules or workflow: rules as one-clause bullets, workflows as numbered top-level steps with expected results.
 - Include only the intent or goal, top-level instructions, rules, and information the agent would not know. Omit detailed commands and sub-steps.
-- Add or edit a sentence only when it changes what the agent does.
+- Keep only sentences that change what the agent does.
 - Apply another skill with "Use the [name](path/SKILL.md) skill for <purpose>." instead of repeating its guidance. Name a skill of another plugin as "the <name> skill of the <plugin> plugin", without a path.
