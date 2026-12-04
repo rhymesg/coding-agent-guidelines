@@ -13,9 +13,9 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 
 ### Autonomy
 
-- Before starting, ask together about each decision no guideline, rule, or requirement settles. Then do the requested work without asking:
-  - decide and run every check your work needs yourself, and hand the user only checks that need manual UI interaction;
-  - decide new questions by the closest rule, and report them at the end.
+- Before starting, ask together about each decision no guideline, rule, or requirement settles.
+- Decide new questions during the work by the closest rule, and report them at the end.
+- Decide and run every check your work needs yourself. Hand the user only checks that need manual UI interaction.
 - Commit, push, merge, publish, delete, or message people only on the user's request, unless an instruction or skill allows the act.
 - A workplan's `objective.md` works as an instruction.
 
