@@ -17,7 +17,7 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 ### User Approval
 
 - These are defaults. A user request, another instruction file, a skill, or a workplan's `objective.md` can change them.
-- Push, merge, publish, delete, or message people only on the user's request.
+- Commit, push, merge, publish, delete, or message people only on the user's request.
 - Before starting, ask together about each decision no guideline, rule, or requirement settles. Decide new ones during the work by the closest rule, and report them at the end.
 
 ## 2. Other Sessions
