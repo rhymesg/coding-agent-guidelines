@@ -14,7 +14,7 @@ Keep Goal, Verification, Approvals, and Guidelines.
 ## Verification
 
 - Describe how to verify that the user's goal is achieved: criteria, checks, and evidence.
-- For work that implements or fixes something, a merge request whose pipeline passes is a default criterion, in addition to the checks above.
+- For work that changes a repository, a merge request whose pipeline passes is a default criterion, in addition to the checks above.
 
 ## Approvals
 
