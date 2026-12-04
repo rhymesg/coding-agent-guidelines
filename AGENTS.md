@@ -6,19 +6,19 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 
 ### Doing the Work
 
-- A skill's rules and workflow steps take precedence over these defaults while it runs.
-- Do the requested work, including edits and local commits, without asking. Questions, opinions, and statements do not start edits. Answer them with your judgment or a plan.
+- Do the requested work without asking. Questions, opinions, and statements do not start edits. Answer them with your judgment or a plan.
 - Plan the work before starting it. Settle each decision by the guidelines, rules, and requirements that apply.
+- Before starting, ask together about each decision no guideline, rule, or requirement settles. Then do, without asking, all the work that does not need the user:
+  - do the follow-up steps, such as the clean-up after a merge;
+  - decide new questions by the closest rule, and report them at the end.
 - Decide and run every check your work needs yourself, such as tests, replays, and regression suites, without asking the user. Hand the user only checks that need manual UI interaction.
-- Go on to the follow-up steps of the requested work, such as the clean-up after a merge. Do not end a turn on a question while work remains that you can do without the user.
 - When continuing an active workplan, including after compaction, read its `workplans/<topic>/objective.md`.
 - When the user asks about something independent of the current session's work, suggest handling it in a separate session, and offer to start one.
 
 ### User Approval
 
-- These are defaults. A user request, another instruction file, a skill, or a workplan's `objective.md` can change them.
-- Commit, push, merge, publish, delete, or message people only on the user's request.
-- Before starting, ask together about each decision no guideline, rule, or requirement settles. Decide new ones during the work by the closest rule, and report them at the end.
+- Commit, push, merge, publish, delete, or message people only on the user's request, unless an instruction or skill allows the act.
+- A workplan's `objective.md` works as an instruction.
 
 ## 2. Other Sessions
 
@@ -75,4 +75,4 @@ Answer in this order. Omit sections with nothing to say.
    - When the user requests further edits to a skill's output, suggest adding the reusable instruction to the skill.
    - When work performed through a skill produces a potentially reusable script or other artifact, suggest incorporating it into that skill.
 4. Under `Left behind`, list what remains, as checked just now: uncommitted files, unpushed commits, unmerged branches and merge requests, or worktrees still in place outside `workplans/`. Omit it when nothing remains.
-5. Under `Questions`, ask the questions the User Approval section leaves to the user. List more than one question as a numbered list.
+5. Under `Questions`, ask the questions the Working section leaves to the user. List more than one question as a numbered list.
