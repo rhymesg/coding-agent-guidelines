@@ -9,12 +9,12 @@ Keep Goal, Verification, Approvals, and Guidelines.
 ## Goal
 
 - Describe the user's desired outcome, including relevant scope and constraints.
-- State the time limit as a date and clock time, 24 hours after the start unless the user sets another.
+- State the time limit as a date and clock time, 24 hours after the user approves the objective and plan, unless the user sets another.
 
 ## Verification
 
 - Describe how to verify that the user's goal is achieved: criteria, checks, and evidence.
-- For work that implements or fixes something, the default criterion is a merge request whose pipeline passes.
+- For work that implements or fixes something, a merge request whose pipeline passes is a default criterion, in addition to the checks above.
 
 ## Approvals
 
@@ -32,6 +32,7 @@ Keep Goal, Verification, Approvals, and Guidelines.
 
 - Check `Status` first: `ongoing`, `paused`, or `completed`. Unless `ongoing`, report it and wait for the user.
 - Start execution after the user approves the initial objective and plan. The approval covers every phase: work until completion or the time limit without ending a turn between phases, within the approved goal, constraints, and approvals.
+- On resuming past the time limit, set a new one 24 hours ahead, unless the user sets another.
 - On resuming, read `objective.md`, `plan.md`, and `tasks.md` in order. Check them against actual files, results, and running work, and update them before continuing.
 
 ### Execution
@@ -61,4 +62,5 @@ Keep Goal, Verification, Approvals, and Guidelines.
 
 - End only when the goal's verification criteria are met, the time limit passes, or evidence shows no meaningful path forward within the approved constraints.
 - Record the goal's verification evidence and limitations in `tasks.md`, then set `Status` to `completed`.
-- Then delete, without approval, what can be regenerated: unpacked bags with a `.zstd` beside them, logs whose results `tasks.md` records, and build folders.
+- When the time limit ends the work before the criteria are met, set `Status` to `paused` instead, and report what remains.
+- After `completed`, delete, without approval, what can be regenerated: unpacked bags with a `.zstd` beside them, logs whose results `tasks.md` records, and build folders.
