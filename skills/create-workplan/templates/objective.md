@@ -9,12 +9,12 @@ Keep Goal, Verification, Approvals, and Guidelines.
 ## Goal
 
 - Describe the user's desired outcome, including relevant scope and constraints.
+- When the outcome is a changed repository, deliver it by default as a merge request whose pipeline passes.
 - State the time limit as a date and clock time, 24 hours after the user approves the objective and plan, unless the user sets another.
 
 ## Verification
 
 - Describe how to verify that the user's goal is achieved: criteria, checks, and evidence.
-- For work that changes a repository, a merge request whose pipeline passes is a default criterion, in addition to the checks above.
 
 ## Approvals
 
