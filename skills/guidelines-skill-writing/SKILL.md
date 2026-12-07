@@ -5,6 +5,7 @@ description: "Keeps skills and agent instructions short and consistent. Use when
 
 # Skill Writing Guidelines
 
+- Put a rule in the shared plugin or repository whose scope it serves. Keep a person's preferences for interacting with the agent and running their own work in their personal skills or instruction files.
 - Put a rule in AGENTS.md when most tasks need it and it fits in a few lines; otherwise put it in a skill. Put it in the section whose heading names its topic.
 - Start the description with a short sentence on what the skill helps achieve, then a sentence starting "Use when" that states the trigger.
 - Start the body directly with rules or workflow: rules as one-clause bullets, workflows as numbered top-level steps with expected results.
