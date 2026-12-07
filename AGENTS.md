@@ -68,7 +68,7 @@ Answer in this order. Omit sections with nothing to say.
 1. State the result under headings that name the work.
 2. Under `Decisions`, list each decision taken during the work and the rule it follows.
 3. Under `Skill improvements`:
-   - When the user requests further edits to a skill's output, suggest adding the reusable instruction to the skill.
+   - When the user requests further edits to a skill's output, suggest the general rule behind them, if it applies to the skill's other tasks.
    - When work performed through a skill produces a potentially reusable script or other artifact, suggest incorporating it into that skill.
 4. Under `Left behind`, list what remains, as checked just now: uncommitted files, unpushed commits, unmerged branches and merge requests, or worktrees still in place outside `workplans/`. Omit it when nothing remains.
 5. Under `Questions`, ask what only the user can decide. List more than one question as a numbered list.
