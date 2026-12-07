@@ -67,6 +67,6 @@ Answer in this order. Omit sections with nothing to say.
 
 1. State the result under headings that name the work.
 2. Under `Decisions`, list each decision taken during the work and the rule it follows.
-3. Under `Skill improvements`, give the suggestion of the [suggest-skill-improvements](skills/suggest-skill-improvements/SKILL.md) skill.
+3. Under `Skill improvements`, the [suggest-skill-improvements](skills/suggest-skill-improvements/SKILL.md) skill's suggestion.
 4. Under `Left behind`, list what remains, as checked just now: uncommitted files, unpushed commits, unmerged branches and merge requests, or worktrees still in place outside `workplans/`. Omit it when nothing remains.
 5. Under `Questions`, ask what only the user can decide. List more than one question as a numbered list.
