@@ -7,7 +7,7 @@ description: "Suggests at most one improvement of the agent's skills or instruct
 
 ## Rules
 
-- Use the loaded skill-writing skills for the change and its placement.
+- Use the skill-writing guidelines of each enabled plugin for the change and its placement.
 
 ## Workflow
 
