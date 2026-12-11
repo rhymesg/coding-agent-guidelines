@@ -23,7 +23,7 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 - Announce when such a run ends, which frees the machine, and when you merge, which may require dependent work to rebase before its heavy tests.
 - While waiting for a time window, a merge, or another session's result, keep a background wait running so messages reach you.
 - In a worktree, give its containers their own name, for example `COMPOSE_PROJECT_NAME=<repo>-<topic>`, so they do not replace those of another checkout of the same repository.
-- Talk to the manager session when one has announced itself; it arranges the work centrally through the [manage-sessions](skills/manage-sessions/SKILL.md) skill. Otherwise, talk to the other sessions directly; when many are running, suggest that the user open a manager session. A nested session, one that another session started, talks to that session instead.
+- Talk to the manager session when one has announced itself; it arranges the work centrally through the [manage-sessions](skills/manage-sessions/SKILL.md) skill. Otherwise, talk to the other sessions directly; when many are running, suggest that the user open a manager session. A nested session, one that another session started, gives its results to that session.
 
 ## 3. Git and Clean-up
 

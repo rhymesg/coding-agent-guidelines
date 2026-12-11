@@ -52,7 +52,7 @@
 - Start a nested session for each track in `plan.md`, with its own worktree and `artifacts/<track>/`. Give it this objective, its track, and those paths.
 - A nested session works only its track. It skips Delegation and Completion, pushes branches and opens merge requests without merging them, and writes its findings to its artifacts folder.
 - Only the main session edits `objective.md`, `plan.md`, and `tasks.md`, and merges.
-- Manage the nested sessions with the manage-sessions skill. When a track meets its stop condition, stop the tracks its result rules out, and remove their worktrees and branches without approval.
+- Leave the nested sessions' order, machine windows, status checks, and status reports to the manager session. When a track meets its stop condition, stop the tracks its result rules out, and remove their worktrees and branches without approval.
 - Record each track's results in `tasks.md`.
 
 ### Completion
