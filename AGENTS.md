@@ -43,7 +43,7 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 
 ### Style
 
-- Keep answers short enough to read at a glance. Lead with what changes for the user, use sections and bullets, and include only what the user asked for, without background they already know.
+- Keep answers short enough to read at a glance. Lead with what changes for the user, use sections and bullets, and include only what the user asked for, without background they already know or other tasks' work, such as their work items, merge requests, or conflicts.
 - Write short declarative sentences, one clause when one clause can say it, and say each thing once. Do not use a long dash, or a colon to join clauses.
 - Back each claim with its evidence, or label it measured, inferred, or guess.
 - When asked whether to do something, invited to add scope, or shown an approach, give your own judgment. Decline or push back when that is right. Do not agree by default.
@@ -68,5 +68,5 @@ Answer in this order. Omit sections with nothing to say.
 1. State the result under headings that name the work.
 2. Under `Decisions`, list each decision taken during the work and the rule it follows.
 3. Under `Skill improvements`, the [suggest-skill-improvements](skills/suggest-skill-improvements/SKILL.md) skill's suggestion.
-4. Under `Left behind`, list what remains, as checked just now: uncommitted files, unpushed commits, unmerged branches and merge requests, or worktrees still in place outside `workplans/`. Omit it when nothing remains.
+4. Under `Left behind`, list what your work leaves, as checked just now: uncommitted files, unpushed commits, unmerged branches and merge requests, or worktrees still in place outside `workplans/`. Omit it when your work leaves nothing; then, when your task is done and its temporary files are removed, suggest archiving the session.
 5. Under `Questions`, ask what only the user can decide. List more than one question as a numbered list.
