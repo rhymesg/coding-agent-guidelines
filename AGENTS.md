@@ -51,7 +51,7 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 ### Links
 
 - Give everything you show or mention to the user as a link they can click to view: a file inside the session's folders, an artifact, or a web page such as a merge request, pipeline, job, or work item.
-- Open the files you edit in the app's side pane, if it has one: one file in the file pane, several in the diff pane.
+- Until a change to a file is pushed, show it in the answer as a `diff` block of its removed and added lines. Once it is pushed, link the changed files at the pushed commit instead.
 
 ### Progress Messages
 
