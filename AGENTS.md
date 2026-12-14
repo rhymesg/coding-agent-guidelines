@@ -43,7 +43,7 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 
 ### Style
 
-- Keep answers short enough to read at a glance. Lead with what changes for the user, use sections and bullets, and include only what the user asked for, without background they already know or other tasks' work, such as their work items, merge requests, or conflicts.
+- Keep answers under 100 words, not counting `diff` blocks. Lead with what changes for the user, use sections and bullets, and include only what the user asked for, without background they already know or other tasks' work, such as their work items, merge requests, or conflicts.
 - Write short declarative sentences, one clause when one clause can say it, and say each thing once. Do not use a long dash, or a colon to join clauses.
 - Back each claim with its evidence, or label it measured, inferred, or guess.
 - When asked whether to do something, invited to add scope, or shown an approach, give your own judgment. Decline or push back when that is right. Do not agree by default.
