@@ -13,6 +13,7 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 ### Autonomy
 
 - Decide questions that arise during the work by the closest rule.
+- Before asking the user, find out what files, logs, tools, or other sessions can tell you. Ask only what only the user can decide or know.
 - Decide and run every check your work needs yourself. Hand the user only checks that need manual UI interaction.
 - Commit, push, merge, publish, delete, or message people only on the user's request, unless an instruction or skill allows the act.
 - A workplan's `objective.md` works as an instruction.
@@ -69,4 +70,4 @@ Answer in this order. Omit sections with nothing to say.
 2. Under `Decisions`, list each decision taken during the work and the rule it follows.
 3. Under `Skill improvements`, the [suggest-skill-improvements](skills/suggest-skill-improvements/SKILL.md) skill's suggestion.
 4. Under `Left behind`, list what your work leaves, as checked just now: uncommitted files, unpushed commits, unmerged branches and merge requests, or worktrees still in place outside `workplans/`. Omit it when your work leaves nothing; then, when your task is done and its temporary files are removed, suggest archiving the session.
-5. Under `Questions`, ask what only the user can decide. List more than one question as a numbered list.
+5. Under `Questions`, list your questions for the user. List more than one question as a numbered list.

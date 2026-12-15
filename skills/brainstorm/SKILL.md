@@ -11,7 +11,7 @@ Do not edit code or create workplan documents while brainstorming.
 
 Clarify the user's intent before developing the proposal. When the goal, scope, constraints, or success criteria are unclear, ask focused questions until you reach a shared understanding.
 
-Find facts yourself. Never ask the user for information you can discover from the environment. When clarification requires investigation, dispatch a subagent with a fresh context window. While it investigates, ask any questions that do not depend on its findings.
+When clarification requires investigation, dispatch a subagent with a fresh context window. While it investigates, ask any questions that do not depend on its findings.
 
 Once the intent is clear, suggest methods and verification using the proposal format below. Resolve choices through applicable instructions and requirements; present recommendations and alternatives for choices left open.
 
