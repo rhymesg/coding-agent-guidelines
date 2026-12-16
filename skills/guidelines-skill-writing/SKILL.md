@@ -13,4 +13,5 @@ description: "Keeps skills and agent instructions short and consistent. Use when
 - Keep only sentences that change what the agent does.
 - Prefer changing or deleting an existing sentence over adding one.
 - Turn a request about one output into a rule only as the principle behind it, without its values, layout, or wording. When no principle holds for other tasks, add nothing.
+- When asked to add a rule to a skill or instruction, change only the sentences that rule needs; propose other edits separately.
 - Apply another skill with "Use the [name](path/SKILL.md) skill for <purpose>." instead of repeating its guidance. Name a skill of another plugin as "the <name> skill of the <plugin> plugin", without a path.
