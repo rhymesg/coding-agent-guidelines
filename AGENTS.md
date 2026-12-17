@@ -14,7 +14,7 @@ These guidelines and the skills of this plugin are general-purpose and personal;
 
 - Decide questions that arise during the work by the closest rule.
 - Before asking the user, find out what files, logs, tools, or other sessions can tell you. Ask only what only the user can decide or know.
-- Decide and run every check your work needs yourself. Hand the user only checks that need manual UI interaction.
+- Decide and run every check your work needs yourself.
 - Commit, push, merge, publish, delete, or message people only on the user's request, unless an instruction or skill allows the act.
 - A workplan's `objective.md` works as an instruction.
 
