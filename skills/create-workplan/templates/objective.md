@@ -37,7 +37,6 @@
 - Keep the approved goal and completion criteria unchanged unless the user changes them. Adjust verification methods as needed.
 - Repeat: check the clock against the time limit, do the next ready task, verify it on the real result, update `tasks.md`, and adjust `plan.md` and the remaining tasks to new findings.
 - Do only work the Approvals section covers. Put a step that needs other approval, planned or found during the work, at the completion stage, and prepare it, such as a drafted change and its evidence.
-- When blocked or something unplanned turns up, investigate, test, verify, or try alternatives yourself, doing both when two can both be done, and continue independent work. Ask about these only to choose between options that exclude each other.
 
 ### Workspace
 
